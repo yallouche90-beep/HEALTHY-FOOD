@@ -4,22 +4,25 @@
   <meta charset="UTF-8">
   <link rel="icon" type="image/png" href="favicon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Healthy Food | Ebooks de recettes healthy &amp; vegan</title>
-  <meta name="description" content="Découvrez 3 ebooks de cuisine healthy et vegan : 45 recettes d’entrées, plats et desserts avec calories par portion. Téléchargement immédiat. Pack complet à 15,92 €.">
-  <meta name="robots" content="index, follow">
+  <title>Ebooks recettes healthy &amp; vegan avec calories | Healthy Food</title>
+  <meta name="description" content="Ebooks de recettes healthy et vegan : 45 recettes avec calories par portion, dès 7,90 €. Menu de Noël offert, calendrier de saison et outils gratuits.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Healthy Food Manger Sain">
+  <link rel="alternate" hreflang="fr" href="https://yallouche90-beep.github.io/HEALTHY-FOOD/">
+  <link rel="alternate" hreflang="x-default" href="https://yallouche90-beep.github.io/HEALTHY-FOOD/">
   <link rel="canonical" href="https://yallouche90-beep.github.io/HEALTHY-FOOD/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%231d8c58'/%3E%3Cpath transform='translate(4.800 4.800) scale(.6)' fill='%23fff' d='M20 4C10 4 4 9 4 16c0 1.400.3 2.600.8 3.600C6.300 14.700 10 11.500 15 9.500c-3.700 2.300-6.600 5.600-8 10.400.9.400 2 .6 3.200.6C17 20.500 20 14 20 4z'/%3E%3C/svg%3E">
 
-  <meta property="og:title" content="Healthy Food | Ebooks de recettes healthy &amp; vegan">
-  <meta property="og:description" content="Découvrez 3 ebooks de cuisine healthy et vegan : 45 recettes d’entrées, plats et desserts avec calories par portion. Téléchargement immédiat. Pack complet à 15,92 €.">
+  <meta property="og:title" content="Ebooks recettes healthy &amp; vegan avec calories | Healthy Food">
+  <meta property="og:description" content="Ebooks de recettes healthy et vegan : 45 recettes avec calories par portion, dès 7,90 €. Menu de Noël offert, calendrier de saison et outils gratuits.">
     <meta property="og:site_name" content="Healthy Food Manger Sain">
   <meta property="og:image" content="https://yallouche90-beep.github.io/HEALTHY-FOOD/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Healthy Food Manger Sain : 3 ebooks, 45 recettes healthy, dès 7,90 €">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Healthy Food | Ebooks de recettes healthy &amp; vegan">
-  <meta name="twitter:description" content="Découvrez 3 ebooks de cuisine healthy et vegan : 45 recettes d’entrées, plats et desserts avec calories par portion. Téléchargement immédiat. Pack complet à 15,92 €.">
+  <meta name="twitter:title" content="Ebooks recettes healthy &amp; vegan avec calories | Healthy Food">
+  <meta name="twitter:description" content="Ebooks de recettes healthy et vegan : 45 recettes avec calories par portion, dès 7,90 €. Menu de Noël offert, calendrier de saison et outils gratuits.">
   <meta name="twitter:image" content="https://yallouche90-beep.github.io/HEALTHY-FOOD/og-image.jpg">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta property="og:type" content="website">
@@ -131,8 +134,56 @@
   #menu-gratuit-details[hidden]{display:block!important}
   body.print-liste #hf-tools-wrapper[hidden]{display:block!important}
 }
+
+/* ===== Finitions typographiques et visuelles ===== */
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+::selection{background:#bfe9d1;color:#134931}
+.uppercase{text-transform:none!important}
+.uppercase[class*="tracking"]{letter-spacing:.005em!important}
+.uppercase.text-xs{font-size:.8rem!important}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ffd43b;outline-offset:3px;border-radius:6px}
+.hf-tick{color:#1d8c58;font-weight:800;margin-right:.4rem}
+
+/* ===== Calendrier de saison ===== */
+.hf-season{background:#fff}
+.hf-months{display:grid;gap:.4rem;grid-template-columns:repeat(4,minmax(0,1fr));max-width:56rem;margin:0 auto 1.6rem;padding:0;list-style:none}
+@media(min-width:560px){.hf-months{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(min-width:960px){.hf-months{grid-template-columns:repeat(12,minmax(0,1fr))}}
+.hf-month{width:100%;border:1.5px solid #cdeedc;background:#fff;color:#187048;border-radius:999px;padding:.55rem .2rem;font:600 .85rem/1 inherit;font-family:inherit;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.hf-month:hover{background:#f0faf4}
+.hf-month[aria-selected="true"]{background:#134931;border-color:#134931;color:#fff}
+.hf-month.is-now:not([aria-selected="true"]){border-color:#1d8c58;box-shadow:inset 0 -3px 0 #1d8c58}
+.hf-panel{max-width:56rem;margin:0 auto;border-top:3px solid #134931;padding-top:1.4rem}
+.hf-panel[hidden]{display:none}
+.hf-panel-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.9rem;font-weight:700;color:#134931;margin:0 0 1.1rem;line-height:1.15}
+.hf-season-cols{display:grid;gap:1.4rem;grid-template-columns:minmax(0,1fr)}
+@media(min-width:700px){.hf-season-cols{grid-template-columns:3fr 2fr}}
+.hf-season-cols h4{font-size:.95rem;font-weight:700;margin:0 0 .6rem;color:#134931;display:flex;align-items:center;gap:.5rem}
+.hf-dot{width:.7rem;height:.7rem;border-radius:50%;display:inline-block;flex:none}
+.hf-dot--veg{background:#1d8c58}.hf-dot--fruit{background:#b3345a}
+.hf-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.hf-tags li{border-radius:999px;padding:.3rem .8rem;font-size:.88rem;line-height:1.3}
+.hf-tags--veg li{background:#eaf7f0;color:#134931;border:1px solid #cdeedc}
+.hf-tags--fruit li{background:#fbeef2;color:#7d2140;border:1px solid #f1d0da}
+.hf-idea{margin-top:1.4rem;padding:.9rem 1.1rem;border-left:4px solid #e0b73a;background:#fffaf0;font-size:.95rem;line-height:1.55;color:#44403c}
+.hf-idea strong{color:#134931}
+.hf-idea a{color:#187048;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.hf-season-note{max-width:56rem;margin:1.2rem auto 0;font-size:.8rem;color:#78716c;line-height:1.5}
+
+/* ===== Dressage ===== */
+.hf-plate-wrap{display:grid;gap:2rem;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){.hf-plate-wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:3rem}}
+.hf-plate-fig{margin:0;text-align:center}
+.hf-plate-fig svg{width:100%;max-width:340px;height:auto}
+.hf-plate-fig figcaption{margin-top:.6rem;font-size:.82rem;color:#78716c}
+.hf-gestes{margin:0;padding:0;list-style:none;display:grid;gap:1.1rem}
+.hf-gestes li{border-left:3px solid #1d8c58;padding-left:1rem}
+.hf-gestes strong{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;color:#134931;line-height:1.2;margin-bottom:.15rem}
+.hf-gestes span{font-size:.95rem;line-height:1.6;color:#44403c}
 </style>
-  <script type="application/ld+json">{
+  <script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -198,6 +249,30 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Chaque recette indique les calories par portion, calculées à partir des ingrédients listés. Ce sont des valeurs indicatives, qui peuvent varier légèrement selon les marques utilisées."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Puis-je adapter les recettes à une allergie ou à un régime ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui, la boîte à outils gratuite propose des idées de substitutions (sans gluten, sans fruits à coque, ingrédient manquant). En cas d’allergie, lisez toujours les étiquettes et demandez conseil à un professionnel de santé."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Combien de temps puis-je conserver les plats ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La plupart des plats cuisinés maison se gardent environ 3 jours au réfrigérateur, et certains peuvent être congelés. Le tableau de conservation de la boîte à outils donne les durées indicatives par type de plat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment être prévenu des nouveaux menus du mois ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Écrivez-nous depuis le bouton « Me prévenir par e-mail » de la boîte à outils : nous vous préviendrons à chaque nouveau menu."
           }
         }
       ]
@@ -366,9 +441,102 @@
           "text": "Faire fondre le reste du chocolat, napper la bûche et réserver au frais au moins 1 heure avant de servir."
         }
       ]
+    },
+    {
+      "@type": "Product",
+      "@id": "https://yallouche90-beep.github.io/HEALTHY-FOOD/#ebook-entrees",
+      "name": "Entrées Healthy – ebook de 15 recettes",
+      "description": "15 recettes fraîches et gourmandes pour commencer vos repas, avec les calories par portion.",
+      "image": "https://yallouche90-beep.github.io/HEALTHY-FOOD/salade-quinoa-legumes-rotis.webp",
+      "brand": {
+        "@type": "Brand",
+        "name": "Healthy Food Manger Sain"
+      },
+      "category": "Ebook de recettes",
+      "inLanguage": "fr",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://payhip.com/b/2RVia",
+        "price": "7.90",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://yallouche90-beep.github.io/HEALTHY-FOOD/#organisation"
+        }
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://yallouche90-beep.github.io/HEALTHY-FOOD/#ebook-plats",
+      "name": "Plats Healthy – ebook de 15 recettes",
+      "description": "15 plats complets et équilibrés pour le quotidien, avec les calories par portion.",
+      "image": "https://yallouche90-beep.github.io/HEALTHY-FOOD/assiette-complete-equilibree.webp",
+      "brand": {
+        "@type": "Brand",
+        "name": "Healthy Food Manger Sain"
+      },
+      "category": "Ebook de recettes",
+      "inLanguage": "fr",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://payhip.com/b/HqhO7",
+        "price": "7.90",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://yallouche90-beep.github.io/HEALTHY-FOOD/#organisation"
+        }
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://yallouche90-beep.github.io/HEALTHY-FOOD/#ebook-desserts",
+      "name": "Desserts Healthy – ebook de 15 recettes",
+      "description": "15 desserts gourmands avec des alternatives plus légères, avec les calories par portion.",
+      "image": "https://yallouche90-beep.github.io/HEALTHY-FOOD/mousse-chocolat-avocat.webp",
+      "brand": {
+        "@type": "Brand",
+        "name": "Healthy Food Manger Sain"
+      },
+      "category": "Ebook de recettes",
+      "inLanguage": "fr",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://payhip.com/b/kLK5z",
+        "price": "7.90",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://yallouche90-beep.github.io/HEALTHY-FOOD/#organisation"
+        }
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://yallouche90-beep.github.io/HEALTHY-FOOD/#pack-complet",
+      "name": "Pack Complet Healthy – 45 recettes",
+      "description": "Les 3 ebooks (entrées, plats, desserts), soit 45 recettes avec calories par portion, et le guide bonus de 7 jours de menus 100 % vegan.",
+      "image": "https://yallouche90-beep.github.io/HEALTHY-FOOD/pack-complet-healthy.webp",
+      "brand": {
+        "@type": "Brand",
+        "name": "Healthy Food Manger Sain"
+      },
+      "category": "Ebook de recettes",
+      "inLanguage": "fr",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://payhip.com/b/61luL",
+        "price": "15.92",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://yallouche90-beep.github.io/HEALTHY-FOOD/#organisation"
+        }
+      }
     }
   ]
-}</script>
+}
+  </script>
 </head>
 <body class="bg-cream text-stone-800 font-sans antialiased selection:bg-sage-200 selection:text-sage-900">
 
@@ -399,6 +567,7 @@
         <a href="#recettes" class="hover:text-sage-600 transition">Idées recettes</a>
         <a href="#menu-noel" class="text-festive-600 font-semibold hover:text-festive-700 transition">Menu Noël</a>
         <a href="#boite-a-outils" class="hover:text-sage-600 transition">Outils gratuits</a>
+        <a href="#saison" class="hover:text-sage-600 transition">De saison</a>
         <a href="#atouts" class="hover:text-sage-600 transition">Nos atouts</a>
         <a href="#faq" class="hover:text-sage-600 transition">FAQ</a>
       </nav>
@@ -422,6 +591,7 @@
         <a href="#recettes" class="py-2.5 px-3 rounded-lg hover:bg-sage-50">Idées recettes</a>
         <a href="#menu-noel" class="py-2.5 px-3 rounded-lg hover:bg-sage-50 text-festive-600 font-semibold">Menu Noël gratuit</a>
         <a href="#boite-a-outils" class="py-2.5 px-3 rounded-lg hover:bg-sage-50">Outils gratuits</a>
+        <a href="#saison" class="py-2.5 px-3 rounded-lg hover:bg-sage-50">De saison</a>
         <a href="#atouts" class="py-2.5 px-3 rounded-lg hover:bg-sage-50">Nos atouts</a>
         <a href="#faq" class="py-2.5 px-3 rounded-lg hover:bg-sage-50">FAQ</a>
         <a href="https://payhip.com/b/61luL" target="_blank" rel="noopener noreferrer"
@@ -458,15 +628,15 @@
           </a>
         </div>
         <ul class="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-stone-600">
-          <li>✅ Téléchargement immédiat</li>
-          <li>✅ Garantie 14 jours</li>
-          <li>✅ Paiement sécurisé</li>
+          <li><span class="hf-tick" aria-hidden="true">✓</span>Téléchargement immédiat</li>
+          <li><span class="hf-tick" aria-hidden="true">✓</span>Garantie 14 jours</li>
+          <li><span class="hf-tick" aria-hidden="true">✓</span>Paiement sécurisé</li>
         </ul>
       </div>
 
       <div class="relative">
         <div class="grid grid-cols-2 gap-3">
-          <div class="col-span-2 rounded-2xl overflow-hidden shadow-lg"><div class="relative overflow-hidden bg-gradient-to-br from-amber-100 to-amber-300 h-48 sm:h-56"><span class="absolute inset-0 flex items-center justify-center text-5xl" aria-hidden="true">🍲</span><img src="buddha-bowl-proteine.webp" alt="Buddha bowl protéiné" width="800" height="600" loading="eager" decoding="async" class="absolute inset-0 w-full h-full object-cover" onerror="this.remove()"></div></div>
+          <div class="col-span-2 rounded-2xl overflow-hidden shadow-lg"><div class="relative overflow-hidden bg-gradient-to-br from-amber-100 to-amber-300 h-48 sm:h-56"><span class="absolute inset-0 flex items-center justify-center text-5xl" aria-hidden="true">🍲</span><img src="buddha-bowl-proteine.webp" alt="Buddha bowl protéiné" width="800" height="600" loading="eager" decoding="async" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover" onerror="this.remove()"></div></div>
           <div class="rounded-2xl overflow-hidden shadow-md"><div class="relative overflow-hidden bg-gradient-to-br from-sage-100 to-sage-300 h-36 sm:h-40"><span class="absolute inset-0 flex items-center justify-center text-5xl" aria-hidden="true">🥗</span><img src="salade-quinoa-legumes-rotis.webp" alt="Salade quinoa & légumes rôtis" width="800" height="600" loading="eager" decoding="async" class="absolute inset-0 w-full h-full object-cover" onerror="this.remove()"></div></div>
           <div class="rounded-2xl overflow-hidden shadow-md"><div class="relative overflow-hidden bg-gradient-to-br from-teal-100 to-teal-300 h-36 sm:h-40"><span class="absolute inset-0 flex items-center justify-center text-5xl" aria-hidden="true">🍱</span><img src="poke-bowl-vegetal.webp" alt="Poke bowl végétal" width="800" height="600" loading="eager" decoding="async" class="absolute inset-0 w-full h-full object-cover" onerror="this.remove()"></div></div>
         </div>
@@ -500,10 +670,10 @@
                 avec calories par portion. Téléchargement immédiat.
               </p>
               <ul class="grid sm:grid-cols-2 gap-2 text-sm text-stone-600 mb-6">
-                <li>✅ 45 recettes en 3 ebooks</li>
-                <li>✅ Calories sur chaque fiche</li>
-                <li>✅ Entrées • Plats • Desserts</li>
-                <li>✅ Garantie 14 jours</li>
+                <li><span class="hf-tick" aria-hidden="true">✓</span>45 recettes en 3 ebooks</li>
+                <li><span class="hf-tick" aria-hidden="true">✓</span>Calories sur chaque fiche</li>
+                <li><span class="hf-tick" aria-hidden="true">✓</span>Entrées • Plats • Desserts</li>
+                <li><span class="hf-tick" aria-hidden="true">✓</span>Garantie 14 jours</li>
               </ul>
               <div class="mb-5">
                 <div class="flex flex-wrap items-baseline gap-3">
@@ -975,7 +1145,7 @@
 
         <!-- Défi 7 jours -->
         <div class="hf-card">
-          <h3>✅ Défi 7 jours « je cuisine sain »</h3>
+          <h3><span class="hf-tick" aria-hidden="true">✓</span>Défi 7 jours « je cuisine sain »</h3>
           <p class="hf-lead">Un petit objectif par jour. Votre progression est enregistrée sur cet appareil.</p>
           <p class="hf-progress" id="hf-defi-count" aria-live="polite">0 / 7 jours</p>
           <div class="hf-bar" aria-hidden="true"><span id="hf-defi-bar"></span></div>
@@ -994,6 +1164,142 @@
         </div>
 
       </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CALENDRIER DE SAISON -->
+  <section id="saison" class="hf-season py-16 sm:py-20 scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-8">
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-sage-900 mb-3">Fruits et légumes de saison, mois par mois</h2>
+        <p class="text-stone-600 max-w-2xl mx-auto">Cuisiner de saison, c’est plus de goût et souvent moins cher. Choisissez un mois pour voir quoi mettre dans votre panier en France.</p>
+      </div>
+      <ul class="hf-months" role="tablist" aria-label="Choisir un mois"><li><button type="button" role="tab" class="hf-month" id="hf-tab-0" aria-controls="hf-panel-0" aria-selected="false" tabindex="-1" data-i="0" aria-label="Janvier">janv.</button></li><li><button type="button" role="tab" class="hf-month" id="hf-tab-1" aria-controls="hf-panel-1" aria-selected="false" tabindex="-1" data-i="1" aria-label="Février">févr.</button></li><li><button type="button" role="tab" class="hf-month" id="hf-tab-2" aria-controls="hf-panel-2" aria-selected="false" tabindex="-1" data-i="2" aria-label="Mars">mars</button></li><li><button type="button" role="tab" class="hf-month" id="hf-tab-3" aria-controls="hf-panel-3" aria-selected="false" tabindex="-1" data-i="3" aria-label="Avril">avr.</button></li><li><button type="button" role="tab" class="hf-month" id="hf-tab-4" aria-controls="hf-panel-4" aria-selected="false" tabindex="-1" data-i="4" aria-label="Mai">mai</button></li><li><button type="button" role="tab" class="hf-month" id="hf-tab-5" aria-controls="hf-panel-5" aria-selected="false" tabindex="-1" data-i="5" aria-label="Juin">juin</button></li><li><button type="button" role="tab" class="hf-month" id="hf-tab-6" aria-controls="hf-panel-6" aria-selected="false" tabindex="-1" data-i="6" aria-label="Juillet">juil.</button></li><li><button type="button" role="tab" class="hf-month" id="hf-tab-7" aria-controls="hf-panel-7" aria-selected="false" tabindex="-1" data-i="7" aria-label="Août">août</button></li><li><button type="button" role="tab" class="hf-month" id="hf-tab-8" aria-controls="hf-panel-8" aria-selected="false" tabindex="-1" data-i="8" aria-label="Septembre">sept.</button></li><li><button type="button" role="tab" class="hf-month" id="hf-tab-9" aria-controls="hf-panel-9" aria-selected="false" tabindex="-1" data-i="9" aria-label="Octobre">oct.</button></li><li><button type="button" role="tab" class="hf-month" id="hf-tab-10" aria-controls="hf-panel-10" aria-selected="false" tabindex="-1" data-i="10" aria-label="Novembre">nov.</button></li><li><button type="button" role="tab" class="hf-month" id="hf-tab-11" aria-controls="hf-panel-11" aria-selected="true" tabindex="0" data-i="11" aria-label="Décembre">déc.</button></li></ul>
+      
+      <div class="hf-panel" role="tabpanel" id="hf-panel-0" aria-labelledby="hf-tab-0" hidden>
+        <h3 class="hf-panel-title">Fruits et légumes de saison en janvier</h3>
+        <div class="hf-season-cols">
+          <div><h4><span class="hf-dot hf-dot--veg" aria-hidden="true"></span>Légumes</h4><ul class="hf-tags hf-tags--veg"><li>betterave</li><li>carotte</li><li>céleri-rave</li><li>chou</li><li>chou-fleur</li><li>endive</li><li>épinard</li><li>mâche</li><li>navet</li><li>panais</li><li>poireau</li><li>courge</li><li>topinambour</li></ul></div>
+          <div><h4><span class="hf-dot hf-dot--fruit" aria-hidden="true"></span>Fruits</h4><ul class="hf-tags hf-tags--fruit"><li>pomme</li><li>poire</li><li>kiwi</li><li>clémentine</li><li>orange</li><li>citron</li><li>pamplemousse</li></ul></div>
+        </div>
+        <p class="hf-idea"><strong>Idée du mois :</strong> Un buddha bowl de carottes, panais et chou rôtis, avec des lentilles. <a href="#recettes">Voir les recettes</a></p>
+      </div>
+      <div class="hf-panel" role="tabpanel" id="hf-panel-1" aria-labelledby="hf-tab-1" hidden>
+        <h3 class="hf-panel-title">Fruits et légumes de saison en février</h3>
+        <div class="hf-season-cols">
+          <div><h4><span class="hf-dot hf-dot--veg" aria-hidden="true"></span>Légumes</h4><ul class="hf-tags hf-tags--veg"><li>betterave</li><li>carotte</li><li>céleri-rave</li><li>chou</li><li>chou-fleur</li><li>endive</li><li>épinard</li><li>mâche</li><li>navet</li><li>panais</li><li>poireau</li><li>topinambour</li></ul></div>
+          <div><h4><span class="hf-dot hf-dot--fruit" aria-hidden="true"></span>Fruits</h4><ul class="hf-tags hf-tags--fruit"><li>pomme</li><li>poire</li><li>kiwi</li><li>orange</li><li>citron</li><li>pamplemousse</li><li>mandarine</li></ul></div>
+        </div>
+        <p class="hf-idea"><strong>Idée du mois :</strong> Un velouté de poireaux et de pommes de terre, et une salade d’endives aux poires. <a href="#recettes">Voir les recettes</a></p>
+      </div>
+      <div class="hf-panel" role="tabpanel" id="hf-panel-2" aria-labelledby="hf-tab-2" hidden>
+        <h3 class="hf-panel-title">Fruits et légumes de saison en mars</h3>
+        <div class="hf-season-cols">
+          <div><h4><span class="hf-dot hf-dot--veg" aria-hidden="true"></span>Légumes</h4><ul class="hf-tags hf-tags--veg"><li>blette</li><li>carotte</li><li>champignon</li><li>chou-fleur</li><li>épinard</li><li>mâche</li><li>navet</li><li>poireau</li><li>radis</li></ul></div>
+          <div><h4><span class="hf-dot hf-dot--fruit" aria-hidden="true"></span>Fruits</h4><ul class="hf-tags hf-tags--fruit"><li>pomme</li><li>poire</li><li>kiwi</li><li>citron</li><li>orange</li><li>pamplemousse</li></ul></div>
+        </div>
+        <p class="hf-idea"><strong>Idée du mois :</strong> Une salade de quinoa aux épinards frais, aux radis et aux pommes. <a href="#recettes">Voir les recettes</a></p>
+      </div>
+      <div class="hf-panel" role="tabpanel" id="hf-panel-3" aria-labelledby="hf-tab-3" hidden>
+        <h3 class="hf-panel-title">Fruits et légumes de saison en avril</h3>
+        <div class="hf-season-cols">
+          <div><h4><span class="hf-dot hf-dot--veg" aria-hidden="true"></span>Légumes</h4><ul class="hf-tags hf-tags--veg"><li>asperge</li><li>blette</li><li>carotte nouvelle</li><li>épinard</li><li>laitue</li><li>navet</li><li>oignon nouveau</li><li>radis</li></ul></div>
+          <div><h4><span class="hf-dot hf-dot--fruit" aria-hidden="true"></span>Fruits</h4><ul class="hf-tags hf-tags--fruit"><li>fraise</li><li>rhubarbe</li><li>pomme</li><li>citron</li><li>kiwi</li></ul></div>
+        </div>
+        <p class="hf-idea"><strong>Idée du mois :</strong> Des asperges rôties avec une salade de quinoa et de radis. <a href="#recettes">Voir les recettes</a></p>
+      </div>
+      <div class="hf-panel" role="tabpanel" id="hf-panel-4" aria-labelledby="hf-tab-4" hidden>
+        <h3 class="hf-panel-title">Fruits et légumes de saison en mai</h3>
+        <div class="hf-season-cols">
+          <div><h4><span class="hf-dot hf-dot--veg" aria-hidden="true"></span>Légumes</h4><ul class="hf-tags hf-tags--veg"><li>artichaut</li><li>asperge</li><li>blette</li><li>carotte nouvelle</li><li>fève</li><li>laitue</li><li>petit pois</li><li>radis</li><li>épinard</li></ul></div>
+          <div><h4><span class="hf-dot hf-dot--fruit" aria-hidden="true"></span>Fruits</h4><ul class="hf-tags hf-tags--fruit"><li>fraise</li><li>rhubarbe</li><li>cerise</li></ul></div>
+        </div>
+        <p class="hf-idea"><strong>Idée du mois :</strong> Un smoothie bowl aux fraises, ou une compote de rhubarbe. <a href="#recettes">Voir les recettes</a></p>
+      </div>
+      <div class="hf-panel" role="tabpanel" id="hf-panel-5" aria-labelledby="hf-tab-5" hidden>
+        <h3 class="hf-panel-title">Fruits et légumes de saison en juin</h3>
+        <div class="hf-season-cols">
+          <div><h4><span class="hf-dot hf-dot--veg" aria-hidden="true"></span>Légumes</h4><ul class="hf-tags hf-tags--veg"><li>artichaut</li><li>aubergine</li><li>concombre</li><li>courgette</li><li>fenouil</li><li>haricot vert</li><li>laitue</li><li>petit pois</li><li>radis</li><li>tomate</li></ul></div>
+          <div><h4><span class="hf-dot hf-dot--fruit" aria-hidden="true"></span>Fruits</h4><ul class="hf-tags hf-tags--fruit"><li>abricot</li><li>cerise</li><li>fraise</li><li>framboise</li><li>groseille</li><li>melon</li><li>rhubarbe</li></ul></div>
+        </div>
+        <p class="hf-idea"><strong>Idée du mois :</strong> Un poke bowl végétal avec concombre, radis et petits pois. <a href="#recettes">Voir les recettes</a></p>
+      </div>
+      <div class="hf-panel" role="tabpanel" id="hf-panel-6" aria-labelledby="hf-tab-6" hidden>
+        <h3 class="hf-panel-title">Fruits et légumes de saison en juillet</h3>
+        <div class="hf-season-cols">
+          <div><h4><span class="hf-dot hf-dot--veg" aria-hidden="true"></span>Légumes</h4><ul class="hf-tags hf-tags--veg"><li>aubergine</li><li>concombre</li><li>courgette</li><li>fenouil</li><li>haricot vert</li><li>maïs</li><li>poivron</li><li>tomate</li></ul></div>
+          <div><h4><span class="hf-dot hf-dot--fruit" aria-hidden="true"></span>Fruits</h4><ul class="hf-tags hf-tags--fruit"><li>abricot</li><li>cerise</li><li>framboise</li><li>melon</li><li>myrtille</li><li>nectarine</li><li>pastèque</li><li>pêche</li><li>prune</li></ul></div>
+        </div>
+        <p class="hf-idea"><strong>Idée du mois :</strong> Des légumes grillés (courgette, aubergine, poivron) avec du houmous. <a href="#recettes">Voir les recettes</a></p>
+      </div>
+      <div class="hf-panel" role="tabpanel" id="hf-panel-7" aria-labelledby="hf-tab-7" hidden>
+        <h3 class="hf-panel-title">Fruits et légumes de saison en août</h3>
+        <div class="hf-season-cols">
+          <div><h4><span class="hf-dot hf-dot--veg" aria-hidden="true"></span>Légumes</h4><ul class="hf-tags hf-tags--veg"><li>aubergine</li><li>blette</li><li>concombre</li><li>courgette</li><li>fenouil</li><li>haricot vert</li><li>maïs</li><li>poivron</li><li>tomate</li></ul></div>
+          <div><h4><span class="hf-dot hf-dot--fruit" aria-hidden="true"></span>Fruits</h4><ul class="hf-tags hf-tags--fruit"><li>figue</li><li>framboise</li><li>melon</li><li>mirabelle</li><li>mûre</li><li>myrtille</li><li>nectarine</li><li>pastèque</li><li>pêche</li><li>prune</li><li>raisin</li></ul></div>
+        </div>
+        <p class="hf-idea"><strong>Idée du mois :</strong> Une salade de tomates et de pêches, et un smoothie bowl aux fruits rouges. <a href="#recettes">Voir les recettes</a></p>
+      </div>
+      <div class="hf-panel" role="tabpanel" id="hf-panel-8" aria-labelledby="hf-tab-8" hidden>
+        <h3 class="hf-panel-title">Fruits et légumes de saison en septembre</h3>
+        <div class="hf-season-cols">
+          <div><h4><span class="hf-dot hf-dot--veg" aria-hidden="true"></span>Légumes</h4><ul class="hf-tags hf-tags--veg"><li>aubergine</li><li>betterave</li><li>brocoli</li><li>carotte</li><li>champignon</li><li>chou-fleur</li><li>courgette</li><li>haricot vert</li><li>poireau</li><li>poivron</li><li>tomate</li></ul></div>
+          <div><h4><span class="hf-dot hf-dot--fruit" aria-hidden="true"></span>Fruits</h4><ul class="hf-tags hf-tags--fruit"><li>figue</li><li>mûre</li><li>noix</li><li>pomme</li><li>poire</li><li>prune</li><li>raisin</li></ul></div>
+        </div>
+        <p class="hf-idea"><strong>Idée du mois :</strong> Un plat de courgettes, d’aubergines et de poivrons rôtis avec du quinoa. <a href="#recettes">Voir les recettes</a></p>
+      </div>
+      <div class="hf-panel" role="tabpanel" id="hf-panel-9" aria-labelledby="hf-tab-9" hidden>
+        <h3 class="hf-panel-title">Fruits et légumes de saison en octobre</h3>
+        <div class="hf-season-cols">
+          <div><h4><span class="hf-dot hf-dot--veg" aria-hidden="true"></span>Légumes</h4><ul class="hf-tags hf-tags--veg"><li>betterave</li><li>brocoli</li><li>carotte</li><li>céleri-rave</li><li>champignon</li><li>chou</li><li>chou-fleur</li><li>courge</li><li>épinard</li><li>fenouil</li><li>mâche</li><li>panais</li><li>poireau</li><li>topinambour</li></ul></div>
+          <div><h4><span class="hf-dot hf-dot--fruit" aria-hidden="true"></span>Fruits</h4><ul class="hf-tags hf-tags--fruit"><li>châtaigne</li><li>coing</li><li>noix</li><li>pomme</li><li>poire</li><li>raisin</li></ul></div>
+        </div>
+        <p class="hf-idea"><strong>Idée du mois :</strong> Une courge rôtie avec des champignons et des lentilles. <a href="#recettes">Voir les recettes</a></p>
+      </div>
+      <div class="hf-panel" role="tabpanel" id="hf-panel-10" aria-labelledby="hf-tab-10" hidden>
+        <h3 class="hf-panel-title">Fruits et légumes de saison en novembre</h3>
+        <div class="hf-season-cols">
+          <div><h4><span class="hf-dot hf-dot--veg" aria-hidden="true"></span>Légumes</h4><ul class="hf-tags hf-tags--veg"><li>betterave</li><li>carotte</li><li>céleri-rave</li><li>champignon</li><li>chou</li><li>chou de Bruxelles</li><li>chou-fleur</li><li>courge</li><li>endive</li><li>épinard</li><li>mâche</li><li>panais</li><li>poireau</li><li>topinambour</li></ul></div>
+          <div><h4><span class="hf-dot hf-dot--fruit" aria-hidden="true"></span>Fruits</h4><ul class="hf-tags hf-tags--fruit"><li>châtaigne</li><li>clémentine</li><li>coing</li><li>kiwi</li><li>noix</li><li>pomme</li><li>poire</li></ul></div>
+        </div>
+        <p class="hf-idea"><strong>Idée du mois :</strong> Un velouté de courge et de châtaignes, avec des pommes ou des poires en dessert. <a href="#recettes">Voir les recettes</a></p>
+      </div>
+      <div class="hf-panel" role="tabpanel" id="hf-panel-11" aria-labelledby="hf-tab-11">
+        <h3 class="hf-panel-title">Fruits et légumes de saison en décembre</h3>
+        <div class="hf-season-cols">
+          <div><h4><span class="hf-dot hf-dot--veg" aria-hidden="true"></span>Légumes</h4><ul class="hf-tags hf-tags--veg"><li>betterave</li><li>carotte</li><li>céleri-rave</li><li>chou</li><li>chou de Bruxelles</li><li>chou-fleur</li><li>courge</li><li>endive</li><li>épinard</li><li>mâche</li><li>panais</li><li>poireau</li><li>topinambour</li></ul></div>
+          <div><h4><span class="hf-dot hf-dot--fruit" aria-hidden="true"></span>Fruits</h4><ul class="hf-tags hf-tags--fruit"><li>châtaigne</li><li>clémentine</li><li>kiwi</li><li>mandarine</li><li>orange</li><li>pamplemousse</li><li>pomme</li><li>poire</li></ul></div>
+        </div>
+        <p class="hf-idea"><strong>Idée du mois :</strong> Le velouté de châtaignes, la courge farcie et la bûche chocolat-poire du Menu de Réveillon offert. <a href="#menu-noel">Voir le menu offert</a></p>
+      </div>
+      <p class="hf-season-note">Calendrier indicatif pour la France métropolitaine : les dates varient selon les régions et les années.</p>
+      <div class="hf-actions" style="justify-content:center;margin-top:1.4rem">
+        <a class="hf-btn" href="calendrier-saison-healthy-food.pdf" download>Télécharger le calendrier en PDF (gratuit)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DRESSAGE -->
+  <section id="dressage" class="py-16 sm:py-20 bg-sage-50 scroll-mt-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-sage-900 mb-3">Dresser l’assiette comme au restaurant</h2>
+        <p class="text-stone-600 max-w-2xl mx-auto">Une même recette paraît plus appétissante avec cinq gestes simples, sans matériel particulier.</p>
+      </div>
+      <div class="hf-plate-wrap">
+        <figure class="hf-plate-fig"><svg viewBox="0 0 240 240" role="img" aria-label="Schéma d’une assiette : bord libre, trois éléments en triangle, sauce en filet" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="120" cy="120" r="112" fill="#f7fbf8" stroke="#cfe6d8" stroke-width="2"/>
+  <circle cx="120" cy="120" r="84" fill="#fff" stroke="#e1efe6" stroke-width="2"/>
+  <path d="M70 150 Q100 128 128 144 T176 128" fill="none" stroke="#b3345a" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+  <ellipse cx="120" cy="86" rx="26" ry="15" fill="#efe3c4"/>
+  <ellipse cx="90" cy="134" rx="24" ry="17" fill="#7fc79a"/>
+  <ellipse cx="152" cy="134" rx="24" ry="17" fill="#f2a65a"/>
+  <circle cx="120" cy="82" r="3" fill="#1d8c58"/><circle cx="127" cy="88" r="2.4" fill="#1d8c58"/><circle cx="113" cy="89" r="2.2" fill="#1d8c58"/>
+  <text x="120" y="22" text-anchor="middle" font-size="11" fill="#78716c" font-family="Plus Jakarta Sans,sans-serif">bord libre</text>
+</svg><figcaption>Un bord libre, trois éléments, une sauce en filet.</figcaption></figure>
+        <ul class="hf-gestes"><li><strong>Laissez respirer le bord</strong><span>Choisissez une assiette plus grande que la portion et essuyez le bord avec un papier propre avant de servir.</span></li><li><strong>Pensez en nombre impair</strong><span>Trois quenelles, cinq tranches, trois pointes de légumes : l’œil trouve l’ensemble plus naturel.</span></li><li><strong>Montez vers le centre</strong><span>Empilez légèrement les éléments au lieu de les étaler à plat, pour donner du relief.</span></li><li><strong>Jouez avec deux couleurs vives</strong><span>Une touche de vert (herbes) et une d’orange ou de rouge (carotte, tomate, grenade) sur une base neutre. Ajoutez les herbes fraîches en dernier.</span></li><li><strong>Servez la sauce à côté ou en filet</strong><span>Elle ne doit pas noyer le plat. Servez un plat chaud sur une assiette tiédie, et un dessert frais sur une assiette passée au réfrigérateur.</span></li></ul>
       </div>
     </div>
   </section>
@@ -1446,6 +1752,38 @@
         });
       }
     }
+  })();
+  </script>
+
+
+  <script>
+  (function(){
+    var tabs=Array.prototype.slice.call(document.querySelectorAll('.hf-month'));
+    if(!tabs.length)return;
+    function show(i,focus){
+      tabs.forEach(function(t,k){
+        var on=k===i;
+        t.setAttribute('aria-selected',on?'true':'false');
+        t.tabIndex=on?0:-1;
+        var p=document.getElementById('hf-panel-'+k);
+        if(p){p.hidden=!on;}
+      });
+      if(focus)tabs[i].focus();
+    }
+    var now=new Date().getMonth();
+    if(tabs[now])tabs[now].classList.add('is-now');
+    show(now,false);
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){show(i,false);});
+      t.addEventListener('keydown',function(e){
+        var n=null;
+        if(e.key==='ArrowRight'||e.key==='ArrowDown')n=(i+1)%tabs.length;
+        else if(e.key==='ArrowLeft'||e.key==='ArrowUp')n=(i+tabs.length-1)%tabs.length;
+        else if(e.key==='Home')n=0;
+        else if(e.key==='End')n=tabs.length-1;
+        if(n!==null){e.preventDefault();show(n,true);}
+      });
+    });
   })();
   </script>
 
