@@ -1,0 +1,51 @@
+# Healthy Food — Site finalisé (v2)
+
+Nouvelle version du site, reconstruite pour convertir les visiteurs en clients.
+Elle remplace l'ancien `index.html` — tout le reste (images, pages légales) est repris tel quel.
+
+## Ce qui a changé (et pourquoi ça attire plus de clients)
+
+1. **Hero qui vend** : promesse claire (« Cuisiner sain, sans se priver, sans y passer des heures »),
+   double appel à l'action (Pack −20 % / ebooks dès 7,90 €) et preuves de confiance immédiates.
+2. **Le Pack mis en avant partout** : carte mise en évidence, tableau comparatif
+   (3 ebooks à l'unité = 23,70 € → Pack 15,92 €, économie de 7,78 € + bonus offert).
+3. **Aperçu des recettes filtrable** (Toutes / Vegan / Healthy) avec les calories — le visiteur
+   goûte avant d'acheter.
+4. **Aimant gratuit visible** : le menu de Noël complet (3 recettes détaillées + liste de courses)
+   n'est plus caché derrière un bouton — il donne envie d'acheter les 45 recettes.
+5. **Outils gratuits qui font revenir** : calendrier de saison (12 mois), liste de courses
+   interactive mémorisée, défi 7 jours avec progression, batch cooking, tableau de conservation,
+   substitutions. Tout est conservé de l'ancienne version, mieux présenté.
+6. **Confiance** : avis Google (lien + QR code), FAQ en accordéon, contact, paiement sécurisé rappelé
+   à chaque étape, mentions légales / CGV / confidentialité inchangées.
+7. **Menu déroulant « Tout le site »** : dans la barre de navigation, un menu liste toutes les
+   rubriques — boutique, Pack, menu de Noël gratuit, recettes, outils, saison, FAQ, avis Google,
+   contact — pour que le visiteur trouve tout en un clic (sur mobile, le menu ☰ fait la même chose).
+8. **Technique** : plus de Tailwind en CDN ni de musique automatique — CSS/JS légers intégrés,
+   site rapide, responsive (mobile + barre d'achat fixe), accessible, SEO renforcé
+   (titre, description, Open Graph, données structurées Produits + Recette + FAQ).
+
+## Ce qui n'a PAS changé
+
+- Les prix : 7,90 € par ebook, Pack 15,92 € au lieu de 19,90 €, Dressage 5,00 €.
+- Les liens d'achat Payhip (2RVia, HqhO7, kLK5z, 61luL, ER5MQ).
+- L'e-mail de contact : yvotchotcho@yahoo.fr.
+- Le lien d'avis Google et le QR code.
+- Toutes les recettes, les calories et les contenus des outils (saison, liste, défi, menu Noël).
+
+## Mise en ligne (GitHub Pages)
+
+1. Sur GitHub, ouvrez le dépôt `yallouche90-beep/HEALTHY-FOOD`.
+2. Remplacez **tous les fichiers** par ceux de ce dossier (ou téléversez le ZIP décompressé).
+   Les noms de fichiers sont identiques à l'ancienne version : aucune autre modification n'est nécessaire.
+3. Attendez 1 à 2 minutes, puis vérifiez https://yallouche90-beep.github.io/HEALTHY-FOOD/
+   (pensez à actualiser avec Ctrl+F5 / Cmd+Maj+R si l'ancienne page reste affichée).
+4. Testez un bouton d'achat Payhip et le menu mobile sur téléphone.
+
+## Fichiers
+
+- `index.html` — le nouveau site complet (CSS + JS intégrés, aucune dépendance externe).
+- `cgv.html`, `mentions-legales.html`, `politique-confidentialite.html` — inchangés.
+- `robots.txt`, `sitemap.xml` — sitemap mis à jour (08/12/2026).
+- Images `.webp` / `.png` / `.jpg` — reprises de l'ancienne version.
+- `LISEZ-MOI.md` — ce fichier (ne pas mettre en ligne, ou le laisser : il ne gêne pas le site).
