@@ -113,6 +113,16 @@
 }
 
 
+/* Ajustements mobile validés : réduire le vide entre les sections et libérer le CTA final */
+@media(max-width:767px){
+  #atouts{padding-bottom:1.5rem!important}
+  #faq{padding-top:1.5rem!important;padding-bottom:1.5rem!important}
+  #faq>div{padding-top:0!important;padding-bottom:0!important}
+  #faq p{line-height:1.55}
+  #atouts .grid{row-gap:1rem}
+  #contenu>section:last-of-type{padding-bottom:2.5rem!important}
+}
+.hf-bottom-bar.hf-hide-for-cta{transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none}
 /* Bandeau mobile : plus discret, se cache quand on lit (défilement vers le bas) */
 @media(max-width:767px){
   .hf-bottom-bar{padding:6px 8px!important;border-radius:16px!important;transition:transform .3s ease,opacity .3s ease}
@@ -1471,11 +1481,23 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ff
   (function(){
     var bar=document.querySelector('.hf-bottom-bar');
     if(!bar)return;
-    var last=window.pageYOffset||0,ticking=false;
+    var last=window.pageYOffset||0,ticking=false,ctaVisible=false;
+    var cta=document.querySelector('#contenu>section:last-of-type');
+    if(cta && 'IntersectionObserver' in window){
+      var observer=new IntersectionObserver(function(entries){
+        ctaVisible=entries.some(function(entry){return entry.isIntersecting;});
+        bar.classList.toggle('hf-hide-for-cta',ctaVisible);
+      },{threshold:0.08});
+      observer.observe(cta);
+    }
     function update(){
       var y=window.pageYOffset||0,d=y-last;
-      if(y<150||d<-6){bar.classList.remove('hf-hide');}
-      else if(d>6){bar.classList.add('hf-hide');}
+      if(ctaVisible){bar.classList.add('hf-hide-for-cta');}
+      else{
+        bar.classList.remove('hf-hide-for-cta');
+        if(y<150||d<-6){bar.classList.remove('hf-hide');}
+        else if(d>6){bar.classList.add('hf-hide');}
+      }
       if(Math.abs(d)>6||y<150)last=y;
       ticking=false;
     }
