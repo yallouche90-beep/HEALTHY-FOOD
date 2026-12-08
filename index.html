@@ -234,6 +234,16 @@ footer.site li{margin:.4rem 0}
 /* sticky mobile bar */
 .sticky-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;gap:.6rem}
 .sticky-bar a{flex:1;text-align:center}
+.lead-form{background:#f2f7f1;border:1px solid #cfe0d2;border-radius:var(--radius);padding:1.4rem 1.6rem;margin:0 1.8rem 1.4rem}
+.lead-form h3{font-size:1.25rem;margin-bottom:.3rem}
+.lead-form p{color:var(--muted);font-size:.97rem}
+.lead-form form{display:flex;flex-direction:column;gap:.7rem;margin-top:.9rem}
+.lead-form label{font-weight:700;font-size:.92rem;color:var(--green)}
+.lead-form input[type="email"]{width:100%;padding:.85rem 1rem;border:1px solid var(--line);border-radius:12px;font-size:1rem;background:#fff}
+.lead-form input[type="email"]:focus{outline:3px solid var(--gold);outline-offset:1px}
+.lead-form .consent{display:flex;gap:.6rem;align-items:flex-start;font-weight:400;font-size:.88rem;color:var(--muted)}
+.lead-form .consent input{accent-color:var(--green2);width:1.05rem;height:1.05rem;margin-top:.15rem;flex-shrink:0}
+.merci{background:#e7f3e8;border:1px solid #bcd8bf;color:var(--green);border-radius:14px;padding:1rem 1.2rem;font-weight:700;margin-bottom:1.2rem}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media(max-width:900px){
   .hero-grid,.bonus-grid,.tools-grid,.split{grid-template-columns:1fr}
@@ -285,6 +295,9 @@ footer.site li{margin:.4rem 0}
           <a href="#faq" role="menuitem">Questions fréquentes <span>FAQ</span></a>
           <a href="#avis-google-title" role="menuitem">Donner un avis Google <span>⭐ merci !</span></a>
           <a href="#contact" role="menuitem">Nous contacter <span>par e-mail</span></a>
+          <div class="drop-group">Suivez-nous</div>
+          <a href="https://www.instagram.com/healthy.food.manger.sain/" target="_blank" rel="noopener noreferrer" role="menuitem">Instagram <span>@healthy.food.manger.sain</span></a>
+          <a href="https://www.facebook.com/share/1ENSrCwXhz/" target="_blank" rel="noopener noreferrer" role="menuitem">Facebook <span>le post du Pack</span></a>
         </div>
       </div>
       <a class="nav-link" href="#boutique">La boutique</a>
@@ -306,6 +319,8 @@ footer.site li{margin:.4rem 0}
     <a href="#dressage">Guide Dressage &amp; Service</a>
     <a href="#faq">FAQ</a>
     <a href="#contact">Nous contacter</a>
+    <a href="https://www.instagram.com/healthy.food.manger.sain/" target="_blank" rel="noopener noreferrer">📸 Instagram — @healthy.food.manger.sain</a>
+    <a href="https://www.facebook.com/share/1ENSrCwXhz/" target="_blank" rel="noopener noreferrer">👍 Facebook</a>
     <a href="https://payhip.com/b/61luL" target="_blank" rel="noopener noreferrer" style="color:var(--green)">→ Pack Complet −20 % : 15,92 €</a>
   </nav>
 </header>
@@ -493,6 +508,7 @@ footer.site li{margin:.4rem 0}
 <!-- MENU NOËL GRATUIT -->
 <section id="menu-noel" style="background:#fff">
   <div class="wrap">
+    <p class="merci hidden" id="merci-msg">✅ Merci ! Votre menu gratuit est en route vers votre boîte e-mail — pensez à vérifier vos spams si vous ne le voyez pas. En attendant, les 3 recettes sont juste ci-dessous. 👇</p>
     <div class="card menu-card">
       <div class="menu-head">
         <span class="eyebrow" style="color:var(--gold)">🎁 Aperçu offert — 100 % gratuit</span>
@@ -504,6 +520,22 @@ footer.site li{margin:.4rem 0}
         <div class="course"><img src="veloute-chataignes.webp" alt="Velouté de châtaignes" width="600" height="450" loading="lazy"><h3>🥣 Entrée · <span class="kcal">220 kcal</span></h3><p><strong>Velouté de châtaignes</strong><br>Pour 4 personnes · recette vegan</p></div>
         <div class="course"><img src="courge-butternut-farcie.webp" alt="Courge butternut farcie" width="600" height="450" loading="lazy"><h3>🎃 Plat · <span class="kcal">440 kcal</span></h3><p><strong>Courge butternut farcie</strong><br>Pour 4 personnes · recette vegan</p></div>
         <div class="course"><img src="buche-chocolat-poire.webp" alt="Bûche chocolat et poire" width="600" height="450" loading="lazy"><h3>🍰 Dessert · <span class="kcal">260 kcal</span></h3><p><strong>Bûche chocolat &amp; poire</strong><br>Pour 8 parts · recette vegan</p></div>
+      </div>
+      <div class="lead-form" id="menu-gratuit-email">
+        <h3>📬 Recevez le menu gratuit par e-mail</h3>
+        <p>Laissez votre e-mail : on vous envoie le menu complet (les 3 recettes + la liste de courses), et de temps en temps nos nouveaux menus du mois. Zéro spam.</p>
+        <form action="https://formsubmit.co/yvotchotcho@yahoo.fr" method="POST">
+          <input type="hidden" name="_subject" value="Nouvel inscrit — Menu de Noël gratuit Healthy Food">
+          <input type="hidden" name="_template" value="box">
+          <input type="hidden" name="_autoresponse" value="Bonjour et merci ! Voici votre Menu de Réveillon Healthy &amp; Vegan offert : https://yallouche90-beep.github.io/HEALTHY-FOOD/#menu-noel — Velouté de châtaignes (220 kcal), Courge butternut farcie (440 kcal), Bûche chocolat &amp; poire (260 kcal), soit environ 920 kcal par personne. La liste de courses est sur la même page. Bonnes fêtes et bonne cuisine ! — Healthy Food Manger Sain">
+          <input type="hidden" name="_next" value="https://yallouche90-beep.github.io/HEALTHY-FOOD/?merci=1#menu-noel">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <label for="lead-email">Votre e-mail</label>
+          <input type="email" id="lead-email" name="email" placeholder="vous@exemple.fr" required autocomplete="email">
+          <label class="consent"><input type="checkbox" name="consentement" required> J'accepte de recevoir le menu gratuit et les nouveaux menus du mois par e-mail. Je peux me désinscrire à tout moment en écrivant à yvotchotcho@yahoo.fr.</label>
+          <button class="btn terra" type="submit">Recevoir mon menu gratuit →</button>
+        </form>
+        <p class="note">Votre e-mail sert uniquement à vous envoyer le menu et nos menus du mois. Ni vendu, ni partagé. <a href="politique-confidentialite.html">Voir la politique de confidentialité →</a></p>
       </div>
       <details class="recipes">
         <summary>📖 Voir les 3 recettes gratuites (ingrédients &amp; préparation)</summary>
@@ -680,6 +712,7 @@ footer.site li{margin:.4rem 0}
         <p style="color:var(--muted)">Une question sur nos ebooks, un achat ou nos recettes ? Nous serons heureux de vous répondre.</p>
         <a class="btn" href="mailto:yvotchotcho@yahoo.fr?subject=Contact%20HEALTHY%20FOOD">✉️ Nous contacter</a>
         <p class="note" style="margin-top:.8rem">Le bouton ouvre votre messagerie pour nous écrire ; aucune inscription automatique n’est créée.</p>
+        <p style="margin-top:.6rem">Ou retrouvez-nous sur <a href="https://www.instagram.com/healthy.food.manger.sain/" target="_blank" rel="noopener noreferrer"><strong>Instagram — @healthy.food.manger.sain</strong></a> et <a href="https://www.facebook.com/share/1ENSrCwXhz/" target="_blank" rel="noopener noreferrer"><strong>Facebook</strong></a>.</p>
       </div>
     </div>
   </div>
@@ -702,6 +735,7 @@ footer.site li{margin:.4rem 0}
     <div>
       <a class="logo" href="./" style="color:#fff"><img src="logo.webp" alt="Logo Healthy Food" width="44" height="44"><span style="color:#fff">Healthy Food<small style="color:#b9c8bd">Manger sain</small></span></a>
       <p style="margin-top:1rem">Ebooks de recettes healthy &amp; vegan, avec les calories indiquées par portion. Découvrez nos 45 recettes dans le Pack Complet !</p>
+      <p style="margin-top:1rem">Suivez-nous : <a href="https://www.instagram.com/healthy.food.manger.sain/" target="_blank" rel="noopener noreferrer">📸 Instagram — @healthy.food.manger.sain</a> · <a href="https://www.facebook.com/share/1ENSrCwXhz/" target="_blank" rel="noopener noreferrer">👍 Facebook</a></p>
     </div>
     <div>
       <h4>Boutique</h4>
@@ -712,6 +746,7 @@ footer.site li{margin:.4rem 0}
         <li><a href="https://payhip.com/b/HqhO7" target="_blank" rel="noopener noreferrer">Plats Healthy — 7,90 €</a></li>
         <li><a href="https://payhip.com/b/kLK5z" target="_blank" rel="noopener noreferrer">Desserts Healthy — 7,90 €</a></li>
         <li><a href="https://payhip.com/b/ER5MQ" target="_blank" rel="noopener noreferrer">Dressage &amp; Service — 5,00 €</a></li>
+        <li><a href="https://payhip.com/HEALTHYFOODMANGERSAIN" target="_blank" rel="noopener noreferrer">Boutique Payhip complète</a></li>
       </ul>
     </div>
     <div>
@@ -740,6 +775,13 @@ footer.site li{margin:.4rem 0}
 (function(){
 "use strict";
 document.getElementById('year').textContent = new Date().getFullYear();
+
+/* Message de remerciement après inscription au menu gratuit (?merci=1) */
+if(new URLSearchParams(location.search).get('merci')==='1'){
+  var merciEl=document.getElementById('merci-msg');
+  if(merciEl){merciEl.classList.remove('hidden');}
+  history.replaceState(null,'',location.pathname+location.hash);
+}
 
 /* Menu mobile */
 var btn=document.getElementById('menu-btn'), nav=document.getElementById('mobile-nav');

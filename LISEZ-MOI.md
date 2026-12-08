@@ -42,6 +42,31 @@ Elle remplace l'ancien `index.html` — tout le reste (images, pages légales) e
    (pensez à actualiser avec Ctrl+F5 / Cmd+Maj+R si l'ancienne page reste affichée).
 4. Testez un bouton d'achat Payhip et le menu mobile sur téléphone.
 
+## Le formulaire e-mail du menu gratuit (nouveau)
+
+La section « Menu de Noël » contient désormais un formulaire « Recevez le
+menu gratuit par e-mail ». Il fonctionne sans compte et sans frais, via le
+service FormSubmit (formsubmit.co) :
+- le visiteur laisse son e-mail (avec une case de consentement obligatoire) ;
+- vous recevez son e-mail à yvotchotcho@yahoo.fr ;
+- le visiteur reçoit aussitôt une réponse automatique avec le lien du menu.
+
+**Étape indispensable après la mise en ligne : l'activation.**
+1. Mettez les fichiers en ligne comme d'habitude.
+2. Sur le site en ligne, remplissez vous-même le formulaire avec votre
+   propre e-mail et envoyez-le (vous verrez une petite vérification
+   anti-spam, c'est normal).
+3. Ouvrez votre boîte yvotchotcho@yahoo.fr : FormSubmit vous a envoyé un
+   e-mail de confirmation — cliquez sur le lien d'activation.
+4. Tant que ce lien n'est pas cliqué, les inscriptions sont mises en
+   attente et ni vous ni les visiteurs ne recevez rien. Vérifiez aussi
+   vos spams si l'e-mail de confirmation n'arrive pas.
+5. Refaites un test avec une autre adresse e-mail : vous devez recevoir
+   l'inscription, et le visiteur la réponse automatique avec le menu.
+
+La politique de confidentialité a été mise à jour en conséquence
+(collecte de l'e-mail, finalité, désinscription, FormSubmit).
+
 ## Fichiers
 
 - `index.html` — le nouveau site complet (CSS + JS intégrés, aucune dépendance externe).
