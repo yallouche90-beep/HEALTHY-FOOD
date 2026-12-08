@@ -49,20 +49,35 @@ menu gratuit par e-mail ». Il fonctionne sans compte et sans frais, via le
 service FormSubmit (formsubmit.co) :
 - le visiteur laisse son e-mail (avec une case de consentement obligatoire) ;
 - vous recevez son e-mail à yvotchotcho@yahoo.fr ;
-- le visiteur reçoit aussitôt une réponse automatique avec le lien du menu.
+- vous lui envoyez le menu en répondant à cet e-mail (voir le texte à
+  copier ci-dessous).
+
+**Pourquoi pas d'envoi automatique ?** La page anti-spam de FormSubmit
+était beaucoup trop lente sur mobile (page blanche qui tourne sans fin),
+donc le captcha a été désactivé : le formulaire part instantanément.
+En contrepartie, la réponse automatique est désactivée elle aussi — c'est
+vous qui envoyez le menu à chaque nouvel inscrit, en un copier-coller.
+À ce volume, c'est rapide, et c'est même plus personnel.
+
+**Texte de réponse à copier-coller pour chaque nouvel inscrit :**
+> Bonjour et merci ! Voici votre Menu de Réveillon Healthy & Vegan offert :
+> https://yallouche90-beep.github.io/HEALTHY-FOOD/#menu-noel
+> Velouté de châtaignes (220 kcal), Courge butternut farcie (440 kcal),
+> Bûche chocolat & poire (260 kcal), soit environ 920 kcal par personne.
+> La liste de courses est sur la même page. Bonnes fêtes et bonne
+> cuisine ! — Healthy Food Manger Sain
 
 **Étape indispensable après la mise en ligne : l'activation.**
 1. Mettez les fichiers en ligne comme d'habitude.
 2. Sur le site en ligne, remplissez vous-même le formulaire avec votre
-   propre e-mail et envoyez-le (vous verrez une petite vérification
-   anti-spam, c'est normal).
+   propre e-mail et envoyez-le.
 3. Ouvrez votre boîte yvotchotcho@yahoo.fr : FormSubmit vous a envoyé un
    e-mail de confirmation — cliquez sur le lien d'activation.
 4. Tant que ce lien n'est pas cliqué, les inscriptions sont mises en
-   attente et ni vous ni les visiteurs ne recevez rien. Vérifiez aussi
-   vos spams si l'e-mail de confirmation n'arrive pas.
+   attente et vous ne recevez rien. Vérifiez aussi vos spams si l'e-mail
+   de confirmation n'arrive pas.
 5. Refaites un test avec une autre adresse e-mail : vous devez recevoir
-   l'inscription, et le visiteur la réponse automatique avec le menu.
+   l'inscription dans votre boîte.
 
 La politique de confidentialité a été mise à jour en conséquence
 (collecte de l'e-mail, finalité, désinscription, FormSubmit).
