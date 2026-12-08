@@ -569,7 +569,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ff
 <!-- Header -->
 <header class="no-print sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-sage-100 shadow-sm">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-<a aria-label="Healthy Food Manger Sain — accueil" class="flex items-center gap-2.5 shrink-0" href="#">
+<a aria-label="Healthy Food Manger Sain — accueil" class="flex items-center gap-2.5 shrink-0" href="#contenu">
 <img alt="Logo Healthy Food – Manger Sain" class="w-12 h-12 sm:w-14 sm:h-14 object-contain rounded-xl bg-white" decoding="async" height="56" src="logo.webp" width="56"/>
 <div class="leading-none">
 <span class="font-serif text-xl sm:text-2xl font-bold text-sage-800 tracking-tight block">Healthy Food</span>
@@ -1041,7 +1041,58 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ff
 </section>
 <!-- BOÎTE À OUTILS GRATUITE -->
 <section class="py-16 sm:py-20 bg-sage-50 scroll-mt-16" id="boite-a-outils">
-<div class="max-w-6xl mx-auto px-4 sm:px-6">Le bouton ci-dessous ouvre un e-mail pour nous demander à être informé(e) des prochains menus. Il ne s’agit pas d’une inscription automatique à une newsletter.</div>
+<div class="max-w-6xl mx-auto px-4 sm:px-6">
+<div class="hf-tools-head text-center mb-8">
+<span class="inline-block bg-emerald-100 text-emerald-800 text-xs font-bold tracking-wider px-4 py-1.5 rounded-full mb-4">🧰 OUTILS PRATIQUES & GRATUITS</span>
+<h2 class="font-serif text-3xl sm:text-4xl font-bold text-sage-900 mb-3">La boîte à outils Healthy Food</h2>
+<p class="text-stone-600 max-w-2xl mx-auto">Des petits outils pour mieux organiser vos repas et cuisiner sereinement.</p>
+<button aria-controls="hf-tools-wrapper" aria-expanded="false" class="hf-btn mt-6" id="toggle-boite-outils" type="button"><span id="toggle-outils-label">🧰 Déplier tous les outils gratuits (liste de courses, batch cooking, défi 7j…)</span><span aria-hidden="true" id="toggle-outils-icon">▼</span></button>
+</div>
+<div hidden id="hf-tools-wrapper">
+<div class="hf-tools-grid">
+<article class="hf-card hf-card--wide" id="liste-courses">
+<h3>🛒 Liste de courses — menu de réveillon</h3>
+<p class="hf-lead">Cochez les ingrédients au fur et à mesure. La liste est mémorisée sur cet appareil. Quantités prévues pour le menu présenté : velouté et plat pour 4 personnes, bûche pour 8 parts.</p>
+<div class="hf-cols">
+<div><h4>🥕 Fruits & légumes</h4><ul>
+<li><label class="hf-check"><input type="checkbox"><span>1 oignon jaune</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>1 oignon rouge</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>1 petite pomme de terre (env. 120 g)</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>2 petites courges butternut (env. 1,4 kg)</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>250 g de champignons de Paris</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>1 gousse d’ail</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>2 poires mûres</span></label></li>
+</ul></div>
+<div><h4>🌱 Épicerie & conserves</h4><ul>
+<li><label class="hf-check"><input type="checkbox"><span>400 g de châtaignes cuites</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>250 g de lentilles vertes cuites et égouttées</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>180 g de farine de blé</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>35 g de cacao non sucré</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>80 g de sucre</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>1 sachet de levure chimique</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>40 g de noix concassées</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>200 g de chocolat noir vegan</span></label></li>
+</ul></div>
+<div><h4>🥛 Frais & liquides</h4><ul>
+<li><label class="hf-check"><input type="checkbox"><span>700 ml de bouillon de légumes</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>100 ml de crème végétale non sucrée</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>220 ml de boisson végétale</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>150 g de yaourt végétal nature</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>3 c. à soupe d’huile d’olive</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>50 ml d’huile neutre</span></label></li>
+<li><label class="hf-check"><input type="checkbox"><span>Thym, poivre, sel et noix de muscade</span></label></li>
+</ul></div>
+</div>
+<div class="hf-actions">
+<button class="hf-btn" id="hf-print-liste" type="button">🖨️ Imprimer la liste</button>
+<button class="hf-btn hf-btn--ghost" id="hf-reset-liste" type="button">↺ Tout décocher</button>
+</div>
+<p class="hf-small">Pensez à vérifier les étiquettes pour choisir des produits bien vegan. Les quantités reprennent celles des trois recettes gratuites.</p>
+</article>
+<article class="hf-card"><h3>📦 Astuce batch cooking</h3><p class="hf-lead">Un peu d’organisation pour gagner du temps en cuisine.</p><ol class="hf-steps"><li>Vérifiez vos placards et préparez la liste de courses.</li><li>Lavez et découpez les légumes à l’avance.</li><li>Préparez les bases qui se conservent au frais.</li><li>Rangez chaque préparation dans une boîte hermétique datée.</li></ol></article>
+<article class="hf-card"><h3>🌿 Votre petit défi sur 7 jours</h3><p class="hf-lead">Cochez une journée lorsque vous avez ajouté un geste simple et équilibré à votre routine.</p><div class="hf-progress" id="hf-defi-count">0 / 7 jours</div><div class="hf-bar"><span id="hf-defi-bar"></span></div><ul>
+<li><label class="hf-check"><input data-defi="1" type="checkbox"><span>Jour 1 — Ajouter un fruit à la journée</span></label></li><li><label class="hf-check"><input data-defi="2" type="checkbox"><span>Jour 2 — Prévoir un légume à chaque repas</span></label></li><li><label class="hf-check"><input data-defi="3" type="checkbox"><span>Jour 3 — Boire régulièrement de l’eau</span></label></li><li><label class="hf-check"><input data-defi="4" type="checkbox"><span>Jour 4 — Cuisiner un repas maison</span></label></li><li><label class="hf-check"><input data-defi="5" type="checkbox"><span>Jour 5 — Tester une nouvelle légumineuse</span></label></li><li><label class="hf-check"><input data-defi="6" type="checkbox"><span>Jour 6 — Préparer une collation simple</span></label></li><li><label class="hf-check"><input data-defi="7" type="checkbox"><span>Jour 7 — Prendre le temps de savourer</span></label></li></ul><div class="hf-actions"><button class="hf-btn hf-btn--ghost" id="hf-defi-reset" type="button">↺ Réinitialiser le défi</button></div><p class="hf-small">Un défi bien-être sans pression : chacun avance à son rythme.</p></article>
+</div></div></div>
 </section>
 <!-- CALENDRIER DE SAISON -->
 <section class="hf-season py-16 sm:py-20 scroll-mt-16" id="saison">
