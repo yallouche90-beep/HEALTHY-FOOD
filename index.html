@@ -243,7 +243,7 @@ footer.site li{margin:.4rem 0}
 .lead-form input[type="email"]:focus{outline:3px solid var(--gold);outline-offset:1px}
 .lead-form .consent{display:flex;gap:.6rem;align-items:flex-start;font-weight:400;font-size:.88rem;color:var(--muted)}
 .lead-form .consent input{accent-color:var(--green2);width:1.05rem;height:1.05rem;margin-top:.15rem;flex-shrink:0}
-.merci{background:#e7f3e8;border:1px solid #bcd8bf;color:var(--green);border-radius:14px;padding:1rem 1.2rem;font-weight:700;margin-bottom:1.2rem}
+.merci{background:#e7f3e8;border:1px solid #bcd8bf;color:var(--green);border-radius:14px;padding:1rem 1.2rem;font-weight:700;margin-bottom:1.2rem;scroll-margin-top:90px}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media(max-width:900px){
   .hero-grid,.bonus-grid,.tools-grid,.split{grid-template-columns:1fr}
@@ -779,7 +779,14 @@ document.getElementById('year').textContent = new Date().getFullYear();
 /* Message de remerciement après inscription au menu gratuit (?merci=1) */
 if(new URLSearchParams(location.search).get('merci')==='1'){
   var merciEl=document.getElementById('merci-msg');
-  if(merciEl){merciEl.classList.remove('hidden');}
+  if(merciEl){
+    merciEl.classList.remove('hidden');
+    /* Le message apparaît après le saut d'ancre : on repositionne la
+       page dessus, sinon il reste caché au-dessus de l'écran sur mobile. */
+    var showMerci=function(){merciEl.scrollIntoView({block:'start'});};
+    showMerci();
+    window.addEventListener('load',function(){setTimeout(showMerci,300);});
+  }
   history.replaceState(null,'',location.pathname+location.hash);
 }
 
