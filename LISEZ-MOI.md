@@ -66,6 +66,25 @@ vous qui envoyez le menu à chaque nouvel inscrit, en un copier-coller.
 > Bûche chocolat & poire (260 kcal), soit environ 920 kcal par personne.
 > La liste de courses est sur la même page. Bonnes fêtes et bonne
 > cuisine ! — Healthy Food Manger Sain
+>
+> Et le menu du mois de janvier est là :
+> https://yallouche90-beep.github.io/HEALTHY-FOOD/#menu-du-mois
+
+## Mesurer l'audience gratuitement (GoatCounter)
+
+Le site compte désormais ses visites avec GoatCounter, un outil gratuit
+et respectueux de la vie privée (pas de cookies, pas de bandeau à
+ajouter). Le code est déjà dans la page, mais il ne comptera rien tant
+que le compte n'est pas créé :
+
+1. Allez sur https://goatcounter.com et créez le compte gratuit.
+2. Choisissez comme code de site : `healthyfood` (c'est celui qui est
+   déjà écrit dans la page).
+3. Une fois le compte créé, les visites apparaissent sur
+   https://healthyfood.goatcounter.com — visiteurs, pages vues, et
+   d'où viennent les gens.
+4. Si vous choisissez un autre code de site, dites-le à Muse : il
+   mettra à jour l'adresse dans la page.
 
 **Étape indispensable après la mise en ligne : l'activation.**
 1. Mettez les fichiers en ligne comme d'habitude.
