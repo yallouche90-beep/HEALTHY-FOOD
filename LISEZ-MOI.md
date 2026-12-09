@@ -30,7 +30,7 @@ Elle remplace l'ancien `index.html` — tout le reste (images, pages légales) e
 - Les prix : 7,90 € par ebook, Pack 15,92 € au lieu de 19,90 €, Dressage 5,00 €.
 - Les liens d'achat Payhip (2RVia, HqhO7, kLK5z, 61luL, ER5MQ).
 - L'e-mail de contact : yvotchotcho@yahoo.fr.
-- Le lien d'avis Google et le QR code.
+- Le lien d'avis Google et le QR code : ils pointent désormais vers la fiche Google Maps « Healthy Food / Manger Sain » (https://maps.app.goo.gl/tChBFgR6DzTD5teH8), qui remplace l'ancien lien g.page mort. Si Yves récupère plus tard le lien direct du formulaire d'avis (« Obtenir des avis » dans le gestionnaire Google), il suffira de le remettre à la place.
 - Toutes les recettes, les calories et les contenus des outils (saison, liste, défi, menu Noël).
 
 ## Mise en ligne (GitHub Pages)
