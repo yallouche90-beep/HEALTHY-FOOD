@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yallouche90-beep.github.io/HEALTHY-FOOD/sitemap.xml
+Sitemap: https://yallouche90-beep.github.io/healthy-food/sitemap.xml

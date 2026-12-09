@@ -35,10 +35,10 @@ Elle remplace l'ancien `index.html` — tout le reste (images, pages légales) e
 
 ## Mise en ligne (GitHub Pages)
 
-1. Sur GitHub, ouvrez le dépôt `yallouche90-beep/HEALTHY-FOOD`.
+1. Sur GitHub, ouvrez le dépôt `yallouche90-beep/healthy-food`.
 2. Remplacez **tous les fichiers** par ceux de ce dossier (ou téléversez le ZIP décompressé).
    Les noms de fichiers sont identiques à l'ancienne version : aucune autre modification n'est nécessaire.
-3. Attendez 1 à 2 minutes, puis vérifiez https://yallouche90-beep.github.io/HEALTHY-FOOD/
+3. Attendez 1 à 2 minutes, puis vérifiez https://yallouche90-beep.github.io/healthy-food/
    (pensez à actualiser avec Ctrl+F5 / Cmd+Maj+R si l'ancienne page reste affichée).
 4. Testez un bouton d'achat Payhip et le menu mobile sur téléphone.
 
@@ -61,14 +61,14 @@ vous qui envoyez le menu à chaque nouvel inscrit, en un copier-coller.
 
 **Texte de réponse à copier-coller pour chaque nouvel inscrit :**
 > Bonjour et merci ! Voici votre Menu de Réveillon Healthy & Vegan offert :
-> https://yallouche90-beep.github.io/HEALTHY-FOOD/#menu-noel
+> https://yallouche90-beep.github.io/healthy-food/#menu-noel
 > Velouté de châtaignes (220 kcal), Courge butternut farcie (440 kcal),
 > Bûche chocolat & poire (260 kcal), soit environ 920 kcal par personne.
 > La liste de courses est sur la même page. Bonnes fêtes et bonne
 > cuisine ! — Healthy Food Manger Sain
 >
 > Et le menu du mois de janvier est là :
-> https://yallouche90-beep.github.io/HEALTHY-FOOD/#menu-du-mois
+> https://yallouche90-beep.github.io/healthy-food/#menu-du-mois
 
 ## Mesurer l'audience gratuitement (GoatCounter)
 
