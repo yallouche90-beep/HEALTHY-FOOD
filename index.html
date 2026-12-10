@@ -245,6 +245,7 @@ footer.site li{margin:.4rem 0}
 .lead-form .consent{display:flex;gap:.6rem;align-items:flex-start;font-weight:400;font-size:.88rem;color:var(--muted)}
 .lead-form .consent input{accent-color:var(--green2);width:1.05rem;height:1.05rem;margin-top:.15rem;flex-shrink:0}
 .merci{background:#e7f3e8;border:1px solid #bcd8bf;color:var(--green);border-radius:14px;padding:1rem 1.2rem;font-weight:700;margin-bottom:1.2rem;scroll-margin-top:90px}
+.form-erreur{background:#fdf0ec;border:1px solid #e8b4a0;color:#9c3d1e;border-radius:14px;padding:1rem 1.2rem;font-weight:700;margin-top:1rem}
 /* présentation Yves */
 .about{display:flex;gap:2rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:2rem}
 .about img{width:180px;height:180px;object-fit:cover;border-radius:50%;flex:none;border:4px solid #fff;box-shadow:var(--shadow)}
@@ -535,16 +536,16 @@ footer.site li{margin:.4rem 0}
       <div class="lead-form" id="menu-gratuit-email">
         <h3>📬 Recevez le menu gratuit par e-mail</h3>
         <p>Laissez votre e-mail : le menu complet (les 3 recettes + la liste de courses) vous sera envoyé par e-mail, ainsi que nos nouveaux menus du mois, de temps en temps. Zéro spam.</p>
-        <form action="https://formsubmit.co/yvotchotcho@yahoo.fr" method="POST">
+        <form id="lead-form" action="https://formsubmit.co/yvotchotcho@yahoo.fr" method="POST">
           <input type="hidden" name="_subject" value="Nouvel inscrit — Menu de Noël gratuit Healthy Food">
           <input type="hidden" name="_template" value="box">
           <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_next" value="https://yallouche90-beep.github.io/healthy-food/?merci=1#menu-noel">
           <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
           <label for="lead-email">Votre e-mail</label>
           <input type="email" id="lead-email" name="email" placeholder="vous@exemple.fr" required autocomplete="email">
           <label class="consent"><input type="checkbox" name="consentement" required> J'accepte de recevoir le menu gratuit et les nouveaux menus du mois par e-mail. Je peux me désinscrire à tout moment en écrivant à yvotchotcho@yahoo.fr.</label>
-          <button class="btn terra" type="submit">Recevoir mon menu gratuit →</button>
+          <button class="btn terra" type="submit" id="lead-submit">Recevoir mon menu gratuit →</button>
+          <p class="form-erreur hidden" id="lead-erreur" role="alert">⚠️ L'envoi n'a pas abouti (le service d'e-mail ne répond pas pour le moment). Réessayez dans quelques instants — votre adresse n'a pas été enregistrée.</p>
         </form>
         <p class="note">Votre e-mail sert uniquement à vous envoyer le menu et nos menus du mois. Ni vendu, ni partagé. <a href="politique-confidentialite.html">Voir la politique de confidentialité →</a></p>
       </div>
@@ -865,6 +866,47 @@ if(new URLSearchParams(location.search).get('merci')==='1'){
     window.addEventListener('load',function(){setTimeout(showMerci,300);});
   }
   history.replaceState(null,'',location.pathname+location.hash);
+}
+
+/* Envoi du formulaire e-mail sans quitter le site (AJAX FormSubmit).
+   Sans cela, quand FormSubmit est lent, le visiteur atterrit sur la page
+   « Thanks! » de FormSubmit au lieu du bandeau vert, et le lien de retour
+   pointe vers la racine github.io (404). Ici le visiteur reste sur le site :
+   succès = bandeau vert affiché, échec = message d'erreur + nouvel essai.
+   Sans JavaScript, le formulaire fonctionne comme avant (envoi classique). */
+var leadForm=document.getElementById('lead-form');
+if(leadForm){
+  leadForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var merciEl=document.getElementById('merci-msg');
+    var errEl=document.getElementById('lead-erreur');
+    var submitBtn=document.getElementById('lead-submit');
+    if(errEl){errEl.classList.add('hidden');}
+    if(submitBtn){submitBtn.disabled=true;submitBtn.textContent='Envoi en cours…';}
+    var controller=new AbortController();
+    var timer=setTimeout(function(){controller.abort();},25000);
+    fetch(leadForm.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{
+      method:'POST',
+      headers:{'Accept':'application/json'},
+      body:new FormData(leadForm),
+      signal:controller.signal
+    }).then(function(res){
+      clearTimeout(timer);
+      if(!res.ok){throw new Error('FormSubmit a répondu '+res.status);}
+      return res.json();
+    }).then(function(){
+      if(merciEl){
+        merciEl.classList.remove('hidden');
+        merciEl.scrollIntoView({block:'start'});
+      }
+      leadForm.reset();
+    }).catch(function(){
+      clearTimeout(timer);
+      if(errEl){errEl.classList.remove('hidden');errEl.scrollIntoView({block:'nearest'});}
+    }).finally(function(){
+      if(submitBtn){submitBtn.disabled=false;submitBtn.textContent='Recevoir mon menu gratuit →';}
+    });
+  });
 }
 
 /* Menu mobile */
