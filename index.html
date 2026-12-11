@@ -112,6 +112,11 @@ nav.main a:hover{color:var(--green2)}
 .proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
 .proof b{display:block;font-family:Georgia,serif;font-size:1.7rem;color:#fff}
 .proof span{font-size:.9rem;opacity:.9}
+/* system steps */
+.system-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.2rem}
+.system-steps div{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
+.system-steps b{display:block;font-size:1rem;margin-bottom:.3rem;color:var(--green)}
+.system-steps span{font-size:.92rem;color:var(--muted)}
 /* products */
 .grid-products{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem}
 .product{display:flex;flex-direction:column;overflow:hidden}
@@ -260,6 +265,7 @@ footer.site li{margin:.4rem 0}
   .dressage-grid{grid-template-columns:1fr 1fr}
   .atouts-grid{grid-template-columns:1fr 1fr}
   .proof-grid{grid-template-columns:1fr 1fr}
+  .system-steps{grid-template-columns:1fr 1fr}
   .menu-courses{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr}
   nav.main .nav-link,nav.main .btn{display:none}
@@ -345,8 +351,8 @@ footer.site li{margin:.4rem 0}
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow">✨ 4 produits · 45 recettes healthy &amp; vegan</span>
-      <h1>Ebooks de recettes healthy &amp; vegan<br><em>— 45 recettes avec calories</em></h1>
-      <p class="lead">Trois ebooks de recettes — entrées, plats, desserts — avec les <strong>calories par portion</strong>, des étapes simples et des ingrédients accessibles. Téléchargement immédiat, à cuisiner dès ce soir.</p>
+      <h1>Manger healthy et vegan au quotidien,<br><em>sans y passer des heures</em></h1>
+      <p class="lead">45 recettes simples avec les calories par portion, un menu gratuit chaque mois, une appli qui cuisine avec ce que vous avez dans le frigo — et 40 ans de métier de la restauration derrière chaque assiette. Healthy Food, ce n'est pas seulement des recettes : c'est un système complet pour bien manger au quotidien, pensé par Yves, maître d'hôtel.</p>
       <div class="hero-cta">
         <a class="btn terra" href="https://payhip.com/b/61luL" target="_blank" rel="noopener noreferrer">Obtenir le Pack −33 % · 15,92 € →</a>
         <a class="btn ghost" href="#boutique">Voir les ebooks dès 7,90 €</a>
@@ -362,6 +368,20 @@ footer.site li{margin:.4rem 0}
       <img src="pack-complet-healthy.webp" alt="Pack complet Healthy Food : les 3 ebooks de recettes et le guide bonus" width="800" height="600" fetchpriority="high">
       <span class="badge-float">−33 % · 15,92 €</span>
       <div class="mini-proof"><strong>45 recettes + 7 jours vegan</strong><br>Entrées · Plats · Desserts · Bonus offert</div>
+    </div>
+  </div>
+</section>
+
+<!-- LE SYSTÈME EN 4 ÉTAPES -->
+<section style="padding:28px 0;background:#fff">
+  <div class="wrap">
+    <span class="eyebrow">🧭 Le système en 4 étapes</span>
+    <h2 style="margin:.4rem 0 0">Comment ça marche</h2>
+    <div class="system-steps">
+      <div><b>1 · Je choisis mes recettes</b><span>45 recettes avec calories : entrées, plats et desserts.</span></div>
+      <div><b>2 · Je suis le menu gratuit du mois</b><span>Noël, janvier, et un nouveau menu chaque mois.</span></div>
+      <div><b>3 · L'appli cuisine avec mon frigo</b><span>Je coche ce que j'ai, elle propose les recettes.</span></div>
+      <div><b>4 · Je dresse comme au restaurant</b><span>Les 5 gestes simples pour une assiette qui donne envie.</span></div>
     </div>
   </div>
 </section>
@@ -416,8 +436,8 @@ footer.site li{margin:.4rem 0}
       <article class="card product featured" id="pack">
         <div class="p-img"><img src="pack-complet-healthy.webp" alt="Pack complet Healthy — sélection de recettes" width="800" height="500" loading="lazy"><span class="tag hot">Le plus complet · −33 %</span></div>
         <div class="p-body">
-          <h3>Pack Complet</h3>
-          <p>Les 45 recettes — entrées, plats et desserts — réunies dans un seul pack, <strong>plus le guide bonus de 7 jours de menus 100 % vegan</strong>.</p>
+          <h3>Pack Complet : tout le système en un seul achat</h3>
+          <p>Les 45 recettes — entrées, plats et desserts — réunies dans un seul pack, <strong>plus le guide bonus de 7 jours de menus 100 % vegan</strong>. Les 45 recettes + le menu vegan 7 jours offert + le menu gratuit du mois + l'appli frigo.</p>
           <ul class="includes"><li>3 ebooks · 45 recettes</li><li>Bonus : 7 jours de menus vegan (4ᵉ PDF)</li><li>28 idées de repas + liste de courses</li></ul>
           <div class="price-row"><span class="price">15,92 €</span><span class="old">23,70 €</span><span class="save">Vous économisez 7,78 €*</span></div>
           <a class="btn terra" href="https://payhip.com/b/61luL" target="_blank" rel="noopener noreferrer">Profiter de −33 % →</a>
@@ -759,6 +779,7 @@ footer.site li{margin:.4rem 0}
         <p>Professionnel de la restauration et de l'hôtellerie depuis près de 40 ans — maître d'hôtel, chef de rang, service petit-déjeuner en hôtel-restaurant semi-gastronomique — j'ai passé ma vie à servir des plats et à accueillir des clients.</p>
         <p>Avec Healthy Food, je partage ce que j'ai appris : <strong>45 recettes healthy &amp; vegan</strong>, simples et gourmandes, avec les calories par portion — pour cuisiner sain sans se priver et sans y passer des heures.</p>
         <p>Et parce que bien manger, c'est aussi bien présenter, le <a href="#dressage"><strong>guide Dressage &amp; Service</strong></a> vous apprend à dresser vos assiettes comme au restaurant.</p>
+        <p><strong>La promesse d'Yves :</strong> <em>« Après 40 ans à servir des clients, je sais qu'on mange d'abord avec les yeux — et que bien manger ne doit pas être compliqué. »</em></p>
       </div>
     </div>
   </div>
